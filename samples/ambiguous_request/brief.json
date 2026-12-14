@@ -1,0 +1,114 @@
+{
+  "summary": "The talent market for Software Engineers in Hyderabad shows moderate advertised demand across 50 postings from 33 unique employers. Top hiring organizations include Microsoft Corporation and Cornerstone OnDemand, with Java and C# emerging as the most prevalent programming skills.",
+  "insights": [
+    {
+      "finding": "Microsoft Corporation leads employer activity with 6 advertised job postings.",
+      "confidence": "HIGH",
+      "supporting_postings_count": 6,
+      "evidence_refs": [
+        "https://www.adzuna.in/details/6000805676?utm_medium=api&utm_source=efa4a057",
+        "https://www.adzuna.in/details/5975006903?utm_medium=api&utm_source=efa4a057",
+        "https://www.adzuna.in/details/5980462451?utm_medium=api&utm_source=efa4a057"
+      ]
+    },
+    {
+      "finding": "Java and C# are tied as the most frequently demanded programming skills, each appearing in 16 percent of evaluated postings.",
+      "confidence": "HIGH",
+      "supporting_postings_count": 8,
+      "evidence_refs": [
+        "https://www.adzuna.in/details/5976089532?utm_medium=api&utm_source=efa4a057",
+        "https://www.adzuna.in/details/5970535786?utm_medium=api&utm_source=efa4a057",
+        "https://www.adzuna.in/details/5968976124?utm_medium=api&utm_source=efa4a057"
+      ]
+    },
+    {
+      "finding": "Compensation data is currently unavailable as zero valid normalized salary samples were reliably parsed.",
+      "confidence": "LOW",
+      "supporting_postings_count": 0,
+      "evidence_refs": [
+        "https://www.adzuna.in/details/5969016702?utm_medium=api&utm_source=efa4a057",
+        "https://www.adzuna.in/details/5982295756?utm_medium=api&utm_source=efa4a057"
+      ]
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Software Engineer",
+    "suggested_salary_band": "Unavailable (0 valid normalized salary samples)",
+    "top_skills_to_emphasize": [
+      "Java",
+      "C#",
+      "Angular",
+      "Azure",
+      "TypeScript"
+    ],
+    "rationale": "Emphasizing core programming languages like Java and C# alongside frameworks like Angular and cloud platforms like Azure aligns with the prevailing technical requirements observed across the 50 analyzed postings."
+  },
+  "hiring_outlook": {
+    "classification": "Competitive",
+    "advertised_demand_signal": "Moderate Advertised Demand",
+    "reason": "Multiple employers (33) are actively advertising 50 opening(s) with overlapping skill requirements; advertised demand is moderate across competing job ads, while candidate supply is not measured.",
+    "evidence_basis": [
+      "50 unique posting(s) across 33 identified employer(s)",
+      "Median posting age is 12.9 day(s)"
+    ],
+    "supply_limitation_note": "Job-posting data reflects advertised employer demand only; it does not directly measure candidate supply, applicant competition, or talent shortages."
+  },
+  "run_notes": {
+    "original_request": {
+      "role": "Engineer",
+      "location": "Hyderabad",
+      "country_code": "in",
+      "seniority": null,
+      "work_mode": null,
+      "employment_type": "full_time",
+      "currency": "INR",
+      "date_range_days": 30,
+      "target_posting_count": 50
+    },
+    "questions_asked": [
+      "What specific engineering domain or specialization are you looking for (e.g., Software Engineer, Civil Engineer, DevOps Engineer)?"
+    ],
+    "answers_received": [
+      "Software Engineer"
+    ],
+    "postings_analysed": 50,
+    "search_retries": 0,
+    "search_attempt_details": [
+      {
+        "attempt": 0,
+        "phase": "initial",
+        "filter_changes": [
+          "Initial search filters (no broadening applied)"
+        ],
+        "queries": [
+          {
+            "what": "Software Engineer",
+            "where": "Hyderabad",
+            "country": "in",
+            "max_days_old": 30,
+            "employment_type": "full_time",
+            "strategy_label": "primary"
+          }
+        ],
+        "executed_query_counts": [
+          {
+            "what": "Software Engineer",
+            "where": "Hyderabad",
+            "fetched_count": 50,
+            "strategy_label": "llm_tool_call_iter_1",
+            "error": null
+          }
+        ],
+        "raw_fetched_in_attempt": 50,
+        "new_unique_in_attempt": 50,
+        "cumulative_unique_postings": 50
+      }
+    ],
+    "assumptions": [],
+    "data_limitations": [
+      "Excluded 2 disclosed salary posting(s) because the pay period (hourly/monthly/annual) was unknown and cannot be safely converted.",
+      "Confidence levels use configurable heuristic thresholds (HIGH >= 25 postings / >= 10 salary samples; MEDIUM >= 10 postings / >= 3 salary samples), not statistically validated confidence intervals."
+    ],
+    "warnings_or_failures": []
+  }
+}
